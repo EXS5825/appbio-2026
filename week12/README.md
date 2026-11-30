@@ -160,12 +160,18 @@ Looks very highly expressed! Especially when compared to my random spot counts f
 Make sure the required tools/environments are active.  
 
 ```
-# Generate per-sample counts
+# 1. Clone the repository
+git clone https://github.com/EXS5825/appbio-2026.git
+
+# 2. Navigate to the week10 folder
+cd appbio-2026/week12
+
+# 3. Generate per-sample counts
 make batch
 
-# Run the script
+# 4. Run the script
 Rscript src/combine_gene_counts.r
 
-# Clean
+# 5. Clean
 make clean
 ```
