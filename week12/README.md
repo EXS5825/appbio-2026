@@ -163,7 +163,7 @@ Make sure the required tools/environments are active.
 # 1. Clone the repository
 git clone https://github.com/EXS5825/appbio-2026.git
 
-# 2. Navigate to the week10 folder
+# 2. Navigate to the week12 folder
 cd appbio-2026/week12
 
 # 3. Generate per-sample counts
