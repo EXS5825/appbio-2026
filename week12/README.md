@@ -1,4 +1,4 @@
-# Homework Assignment 12
+# Homework Assignment 12: Generate RNA-Seq count matrices
 Setup: Make sure the required tools are active.  
 (bioinfo environment activated)
 ```
