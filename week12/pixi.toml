@@ -1,0 +1,18 @@
+[workspace]
+authors = ["MLE <exs5825@psu.edu>"]
+channels = ["conda-forge", "bioconda"]
+name = "week12"
+platforms = ["osx-64", "linux-64", "osx-arm64"]
+version = "0.1.0"
+
+[tasks]
+
+[dependencies]
+make = ">=4.4.1,<5"
+curl = ">=8.23.0,<9"
+parallel = ">=20260922,<20260923"
+r-base = ">=4.6.2,<4.7"
+hisat2 = ">=2.2.3,<3"
+samtools = ">=1.24,<2"
+deeptools = ">=4.0.0,<5"
+subread = ">=2.1.1,<3"
