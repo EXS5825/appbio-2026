@@ -1,3 +1,11 @@
+1. Run forfun.py: 
+```
+python forfun.py
+# Or if that doesn't work
+python3 forfun.py
+
+```
+
 # Homework Assignment 15: Perform a functional enrichment analysis
 * Using the instructions from the Biostar Handbook, ran a differential expression analysis using the count matrix from the human airway cells. 
 * Worked with Claude (including my customized coding rules) to write code to perform a functional enrichment analysis and plot the enrichment results. 
