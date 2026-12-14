@@ -1,0 +1,18 @@
+# Software environment for the airway analysis.
+# Create it with:  pixi install   (or: make install)
+
+[workspace]
+name = "airway"
+channels = ["conda-forge"]
+platforms = ["linux-64", "osx-64", "osx-arm64", "win-64"]
+
+[dependencies]
+python = ">=3.11,<3.14"
+pandas = "*"
+numpy = "*"
+matplotlib-base = "*"
+requests = "*"
+
+# PyDESeq2 on Bioconda lags behind (0.5.x); the scripts need 0.7, so use PyPI.
+[pypi-dependencies]
+pydeseq2 = ">=0.7,<0.8"
