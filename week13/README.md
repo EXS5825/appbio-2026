@@ -41,7 +41,7 @@ FN: False negatives - genes that were changed yet have FDR >= 0.05
 ```
 pixi run R
 
-> truth  <- read.csv("simulated_counts.csv")
+truth  <- read.csv("simulated_counts.csv")
 truth  <- truth[rowSums(truth[, c("A1","A2","A3","B1","B2","B3")]) > 0, ]  # genes with data
 res    <- read.csv("edger.csv")
 fdr    <- res$FDR[match(truth$id, res$id)]   # NA if edgeR filtered the gene out
@@ -59,7 +59,7 @@ changed FALSE TRUE
 
 Obtaining TP/FP/TN/FN values:
 ```
-> TP <- sum(change & sig)
+TP <- sum(change & sig)
 FP <- sum(!change & sig)
 TN <- sum(!change & !sig)
 FN <- sum(change & !sig)
@@ -94,7 +94,7 @@ Comparison table:
 | precision (share of calls that are real) | 0.98 | 0.8 |
 | observed_FDR | 0.02 | 0.2 |
 
-
-
-We'd want to know wether the method is able to recover the known state from the simulated data.
-Write the code needed to calculate these values.
+## Comparison summary
+* edgeR is more cautious than DESeq2. Almost every gene it calls is a real change, but it finds less than a third of them. Also, its hits are a subset of DESeq2's. All 50 edgeR genes were also called by DESeq2. 
+* DESeq2 adds 30 more changes, but only 15 more real changes. One in five of its calls is wrong, four times than what is supposed to be allowed from FDR < 0.05.
+* Both methods miss most of the changes. 102 of the 166 changed genes were found by neither. Of those 166, 25 never had a chance, because their coverage was too low to pass the filter. The rest changed too little to show up with only 3 replicates against the background noise.
