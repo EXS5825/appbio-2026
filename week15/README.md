@@ -1,5 +1,6 @@
-1. Run forfun.py: 
+1. Inspect and run forfun.py: 
 ```
+cat forfun.py
 python forfun.py
 # Or if that doesn't work
 python3 forfun.py
