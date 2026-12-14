@@ -1,0 +1,17 @@
+[workspace]
+name = "rnaseq-simulations"
+channels = ["conda-forge", "bioconda"]
+platforms = ["osx-arm64"]   # or ["osx-64"] if `uname -m` says x86_64
+
+[dependencies]
+r-base = "4.4.*"
+r-optparse = "*"
+bioconductor-proper = "*"
+bioconductor-edger = "*"
+bioconductor-deseq2 = "*"
+
+[tasks]
+simulate = "Rscript src/simulate_counts.r"
+edger    = "Rscript src/edger.r -c simulated_counts.csv -d simulated_design.csv"
+deseq2   = "Rscript src/deseq2.r -c simulated_counts.csv -d simulated_design.csv"
+evaluate = "Rscript src/evaluate.r"
